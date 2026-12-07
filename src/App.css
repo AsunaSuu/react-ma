@@ -1,0 +1,311 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background-color: #f4f5fa;
+    color: #2b2b2b;
+}
+
+.app {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #8b5cf6 0%, #a78bfa 250px, #f4f5fa 250px);
+    padding: 0 0 48px;
+}
+
+.topbar {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 20px 24px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 0.05em;
+}
+
+.nav {
+    display: flex;
+    gap: 8px;
+}
+
+.nav-button {
+    border: none;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.8);
+    padding: 10px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+    .nav-button:hover {
+        background: rgba(255, 255, 255, 0.15);
+        color: #ffffff;
+    }
+
+    .nav-button.active {
+        background: #ffffff;
+        color: #6d28d9;
+        font-weight: 600;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+.content {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    padding: 0 24px;
+}
+
+.panel {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+    .panel h2 {
+        margin-top: 0;
+        font-size: 26px;
+        color: #1a1a1a;
+    }
+
+.users-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 16px;
+}
+
+.user-card {
+    border: 1px solid #e5e7eb;
+    background: #fafafa;
+    border-radius: 16px;
+    padding: 20px;
+    transition: 0.2s ease;
+}
+
+    .user-card:hover {
+        border-color: #d8b4fe;
+        box-shadow: 0 4px 12px rgba(139, 92, 246, 0.08);
+    }
+
+.user-main {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+    .user-main h3 {
+        margin: 0 0 6px;
+        font-size: 18px;
+        color: #111827;
+    }
+
+    .user-main p {
+        margin: 4px 0;
+        color: #4b5563;
+    }
+
+.muted {
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+.ghost-button {
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    color: #374151;
+    padding: 10px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+    .ghost-button:hover {
+        background: #f3e8ff;
+        border-color: #a855f7;
+        color: #6d28d9;
+    }
+
+.primary-button {
+    justify-self: start;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 14px;
+    background: #8b5cf6;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    box-shadow: 0 4px 14px rgba(139, 92, 246, 0.3);
+}
+
+    .primary-button:hover:not(:disabled) {
+        background: #7c3aed;
+        transform: translateY(-1px);
+    }
+
+    .primary-button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        box-shadow: none;
+    }
+
+.posts-block {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.posts-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 12px;
+}
+
+    .posts-list li {
+        padding: 16px;
+        border-radius: 12px;
+        background: #f3f4f6;
+        border-left: 4px solid #8b5cf6;
+    }
+
+    .posts-list h4 {
+        margin: 0 0 8px;
+        font-size: 16px;
+        color: #111827;
+    }
+
+    .posts-list p {
+        margin: 0;
+        color: #4b5563;
+        line-height: 1.5;
+    }
+
+.user-form {
+    display: grid;
+    gap: 20px;
+    max-width: 500px;
+}
+
+    .user-form label {
+        display: grid;
+        gap: 8px;
+        font-size: 14px;
+        color: #374151;
+    }
+
+    .user-form input {
+        width: 100%;
+        padding: 12px 16px;
+        border-radius: 12px;
+        border: 1px solid #d1d5db;
+        background: #ffffff;
+        color: #111827;
+        outline: none;
+        font-size: 15px;
+        transition: 0.2s ease;
+    }
+
+        .user-form input:focus {
+            border-color: #8b5cf6;
+            box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+        }
+
+.status {
+    padding: 20px;
+    border-radius: 16px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    color: #374151;
+}
+
+    .status.small {
+        padding: 14px 16px;
+        font-size: 14px;
+        margin-top: 12px;
+    }
+
+    .status.error, .field-error {
+        color: #dc2626;
+    }
+
+    .status.error {
+        border-color: #fca5a5;
+        background: #fef2f2;
+    }
+
+.field-error {
+    font-size: 12px;
+}
+
+.result-block {
+    padding: 20px;
+    border-radius: 16px;
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+}
+
+    .result-block pre {
+        margin: 12px 0 0;
+        overflow-x: auto;
+        color: #4c1d95;
+        font-size: 13px;
+    }
+
+/* Стили для формы добавления поста */
+.add-post-form {
+    margin-top: 24px;
+    padding: 16px;
+    background: #ffffff;
+    border: 1px dashed #a855f7; /* Фиолетовая пунктирная рамка */
+    border-radius: 12px;
+    display: grid;
+    gap: 12px;
+}
+
+    .add-post-form h4 {
+        margin: 0 0 4px;
+        font-size: 14px;
+        color: #6d28d9;
+    }
+
+    .add-post-form input,
+    .add-post-form textarea {
+        width: 100%;
+        padding: 10px 14px;
+        border-radius: 8px;
+        border: 1px solid #d1d5db;
+        font-family: inherit;
+        font-size: 14px;
+        outline: none;
+        resize: vertical;
+    }
+
+        .add-post-form input:focus,
+        .add-post-form textarea:focus {
+            border-color: #8b5cf6;
+        }
+
+.small-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+    justify-self: start;
+}
